@@ -1,0 +1,40 @@
+{
+  "group_no": "02",
+  "model_id": "facebook/metaclip-2-worldwide-b16",
+  "seed": 42,
+  "run_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "n_runs": 10,
+  "n_eval_gallery": 416,
+  "n_eval_query": 181,
+  "group_col": "category",
+  "dedup_caption_mask": true,
+  "qbnorm_beta": 5.0,
+  "qbnorm_k": 50,
+  "ds_temp_plain": 0.01,
+  "ds_temp_center": 0.03,
+  "near_dup_cos": 0.95,
+  "final_method": "Centering + Dual Softmax",
+  "final_method_manual": false,
+  "top_k_submit": 10,
+  "submission_file": "hasil_test_kelompok_02.csv",
+  "submission_md5": "9b3075714d2bec162134f116f86415fa",
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "torch": "2.14.1+cpu",
+    "transformers": "5.25.0"
+  },
+  "device": "cpu"
+}
